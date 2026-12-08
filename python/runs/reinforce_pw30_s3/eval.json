@@ -1,0 +1,21 @@
+{
+  "model": "runs\\reinforce_pw30_s3\\model_final.pt",
+  "global_step": 403088,
+  "episodes": 64,
+  "success_rate": 0.0,
+  "finish_time_mean": null,
+  "finish_time_std": null,
+  "deterministic": true,
+  "Success": 0.0,
+  "Fell": 0.0,
+  "OffTrack": 0.0,
+  "Timeout": 1.0,
+  "FinalProgress": 0.11480512504931539,
+  "PostureWeight": 30.0,
+  "TiltDeg": 0.035335501219378784,
+  "PitchDeg": -0.03128787825698964,
+  "ContactFL": 0.9982999861240387,
+  "ContactFR": 0.9982999861240387,
+  "ContactBL": 0.9979000240564346,
+  "ContactBR": 0.9979000240564346
+}

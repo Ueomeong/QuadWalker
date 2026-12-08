@@ -1,0 +1,23 @@
+{
+  "run_name": "posture30",
+  "seed": 0,
+  "env_path": null,
+  "worker_id": 0,
+  "no_graphics": false,
+  "time_scale": 20.0,
+  "total_steps": 400000,
+  "rollout_steps": 4096,
+  "epochs": 10,
+  "minibatch_size": 256,
+  "gamma": 0.99,
+  "lam": 0.95,
+  "clip": 0.2,
+  "lr": 0.0003,
+  "ent_coef": 0.0,
+  "vf_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "hidden": 128,
+  "init_log_std": -0.5,
+  "no_obs_norm": false,
+  "save_every": 50
+}

@@ -1,0 +1,5 @@
+# Python 3.10.12 (conda 권장)
+mlagents_envs==1.1.0
+torch
+matplotlib
+pandas

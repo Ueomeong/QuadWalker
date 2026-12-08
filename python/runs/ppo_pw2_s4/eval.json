@@ -1,0 +1,22 @@
+{
+  "model": "runs\\ppo_pw2_s4\\model_final.pt",
+  "global_step": 401408,
+  "episodes": 64,
+  "success_rate": 1.0,
+  "finish_time_mean": 9.90625,
+  "finish_time_std": 0.5147435647970745,
+  "deterministic": true,
+  "Success": 1.0,
+  "Fell": 0.0,
+  "OffTrack": 0.0,
+  "Timeout": 0.0,
+  "FinalProgress": 10.01169140636921,
+  "PostureWeight": 30.0,
+  "FinishTime": 9.895933598279953,
+  "TiltDeg": 3.229760330170393,
+  "PitchDeg": 2.0751972161233425,
+  "ContactFL": 0.39691142830997705,
+  "ContactFR": 0.42929608654230833,
+  "ContactBL": 0.7385578788816929,
+  "ContactBR": 0.7311188317835331
+}

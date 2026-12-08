@@ -1,0 +1,22 @@
+{
+  "model": "runs\\a2c_pw30_s2\\model_final.pt",
+  "global_step": 400384,
+  "episodes": 64,
+  "success_rate": 1.0,
+  "finish_time_mean": 15.5875,
+  "finish_time_std": 0.6286145480340078,
+  "deterministic": true,
+  "Success": 1.0,
+  "Fell": 0.0,
+  "OffTrack": 0.0,
+  "Timeout": 0.0,
+  "FinalProgress": 10.009863302111626,
+  "PostureWeight": 30.0,
+  "FinishTime": 15.574368849396706,
+  "TiltDeg": 2.411784164607525,
+  "PitchDeg": 1.8757432792335749,
+  "ContactFL": 0.4226563246920705,
+  "ContactFR": 0.4501267415471375,
+  "ContactBL": 0.8557460280135274,
+  "ContactBR": 0.9341578325256705
+}

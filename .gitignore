@@ -1,0 +1,49 @@
+# ===== Unity =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+.vs/
+.vscode/
+.idea/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ===== 학습 결과 =====
+# 최종 모델(model_final.pt), progress.csv, eval.json, config.json 
+python/runs/*/model_[0-9]*.pt
+python/runs/*/train.log
+python/runs/*/eval.log
+python/runs/exetest_s0/
+
+# ===== 기타 =====
+.DS_Store
+Thumbs.db
+Assets/YughuesFreeSandMaterials/
+Assets/YughuesFreeSandMaterials.meta
