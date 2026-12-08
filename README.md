@@ -1,6 +1,6 @@
 # QuadWalker: 관절 4개짜리 4족 로봇의 직선 트랙 주행 강화학습
 
-> 강화학습개론 기말 프로젝트 · `<20221625> <최주호>` · 보고서: [`report/`](report/)
+> 강화학습개론 기말 프로젝트 · `<20221625> <최주호>` · 보고서: [PPTX](report/QuadWalker_report.pptx)
 
 Unity에서 직접 만든 4족 로봇(몸통 + 엉덩이 관절 4개 + 다리 4개)이 10m 직선 트랙의 결승선까지 가도록
 **REINFORCE / A2C / PPO를 구현**하여 학습시켰습니다. (ML-Agents의 내장 학습기 `mlagents-learn`은 사용하지 않고,
