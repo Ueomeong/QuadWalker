@@ -7,7 +7,7 @@
 입력:  runs/<그룹>_s<시드>/progress.csv, eval.json
 출력:  figures/<실험>_curves.png   학습 곡선 (시드 평균 ± 95% 신뢰구간)
        figures/<실험>_eval.png     최종 평가 막대그래프 (시드 평균 ± 95% 신뢰구간)
-       figures/<실험>_summary.csv  요약 표 (보고서 표로 그대로 사용)
+       figures/<실험>_summary.csv  요약 표 
 필요 패키지: pip install matplotlib pandas
 """
 import argparse
@@ -119,7 +119,6 @@ def curve_on_grid(runs, col, grid, smooth=3):
 
 
 def direct_labels(ax, items, min_gap_frac=0.07):
-    """선 끝에 이름 붙이기 (겹치지 않게 세로로 밀어냄). 글자는 텍스트 색, 옆 점이 시리즈 색"""
     items = [it for it in items if not math.isnan(it[1])]
     if not items:
         return

@@ -1,18 +1,18 @@
 """
-QuadWalker 강화학습 (직접 구현, mlagents-learn 사용 안 함)
+QuadWalker 강화학습 (직접 구현, mlagents-learn X)
 
 세 알고리즘이 같은 신경망 / 같은 데이터 수집 코드를 쓰고, "업데이트 규칙"만 다르다.
-  --algo reinforce : REINFORCE + baseline (7장)
+  --algo reinforce : REINFORCE + baseline
                      · 끝난 에피소드의 Monte Carlo return G_t 사용 (λ=1), 이점 = G_t − V(s_t)
                      · 모은 데이터로 그래디언트 1번
-  --algo a2c       : Advantage Actor-Critic (8장)
+  --algo a2c       : Advantage Actor-Critic 
                      · critic으로 bootstrap 한 GAE 이점 사용, 짧은 롤아웃마다 그래디언트 1번
-  --algo ppo       : PPO-Clip (9장)
+  --algo ppo       : PPO-Clip 
                      · 같은 데이터로 여러 epoch × minibatch, 확률비 clip으로 큰 변화 방지
 
 공통
   - 정책: 관측 → 행동 평균 μ, 상태와 무관한 log σ → Normal(μ, σ)  (연속 행동 4개)
-  - 실전 팁(10장): 관측 running mean/std 정규화, terminated/truncated 구분, 시드별 실행, CSV 로그
+  - 실전 팁: 관측 running mean/std 정규화, terminated/truncated 구분, 시드별 실행, CSV 로그
 
 사용 예
   에디터:   python train.py --algo ppo --run-name ppo_pw30 --posture-weight 30 --seed 0     (실행 후 Unity에서 Play)
